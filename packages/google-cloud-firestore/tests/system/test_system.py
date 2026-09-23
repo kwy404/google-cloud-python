@@ -1369,7 +1369,6 @@ def test_bson_query_ordering(client, cleanup, database):
     assert results == [BSONMinKey(), BSONInt32(10), BSONMaxKey()]
 
 
-
 @pytest.fixture(scope="module")
 def query_docs(client, database):
     collection_id = "qs" + UNIQUE_RESOURCE_ID
